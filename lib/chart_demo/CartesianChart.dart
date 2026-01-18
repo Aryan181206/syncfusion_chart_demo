@@ -1,5 +1,3 @@
-
-
 import 'package:flutter/material.dart';
 import 'package:syncfusion_flutter_charts/charts.dart';
 
@@ -36,7 +34,6 @@ class _CartesianchartState extends State<Cartesianchart> {
                 primaryXAxis: CategoryAxis(),
                 primaryYAxis: NumericAxis(title: AxisTitle(text: "No. of Items" , textStyle: TextStyle(color: Colors.black , fontSize: 18 , fontWeight: FontWeight.bold),),),
                 title: ChartTitle(text: "Sales Data" , textStyle: TextStyle(color: Colors.black , fontSize: 18 , fontWeight: FontWeight.bold)),
-                //legend: Legend(isVisible: false ) ,
                 series: <CartesianSeries>[
                   LineSeries <ChartData, String>(
                     dataSource: [
@@ -79,8 +76,6 @@ class _CartesianchartState extends State<Cartesianchart> {
                       ChartDataArea(1993, 5),
                       ChartDataArea(1994, 2),
                     ],
-                    //color: Colors.black,
-                    //dashArray: [5,5],
                     gradient: LinearGradient(colors: [
                       Colors.red,
                       Colors.orange,
@@ -148,7 +143,6 @@ class _CartesianchartState extends State<Cartesianchart> {
                       ChartDataBubble(2005, 1, 35),
                       ChartDataBubble(2006, 3, 40),
                     ],
-                      //color: Colors.red,
                       gradient: LinearGradient(colors:[
                         Colors.red,
                         Colors.orange,

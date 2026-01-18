@@ -25,7 +25,6 @@ class _PyramidchartState extends State<Pyramidchart> {
       body: Center(
         child: SingleChildScrollView(
           child: SfPyramidChart(
-
             tooltipBehavior: _tooltipBehavior,
             legend: Legend(
                 isVisible: true ,

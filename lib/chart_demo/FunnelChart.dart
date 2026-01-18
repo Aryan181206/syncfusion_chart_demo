@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:syncfusion_flutter_charts/charts.dart';
+
 class Funnelchart extends StatefulWidget {
   const Funnelchart({super.key});
 
@@ -25,8 +26,6 @@ class _FunnelchartState extends State<Funnelchart> {
           padding: const EdgeInsets.only(  bottom: 28.0),
           child: Center(
             child: SfFunnelChart(
-              //funnel size
-
               tooltipBehavior: _tooltipBehavior,
               legend: Legend(isVisible: true ,position: LegendPosition.bottom),
               title: ChartTitle(text: "Funnel Chart" , textStyle: TextStyle(color: Colors.black , fontSize: 22 , fontWeight: FontWeight.bold)),
@@ -45,9 +44,9 @@ class _FunnelchartState extends State<Funnelchart> {
                 xValueMapper: (ChartData data, _) => data.x,
                 yValueMapper: (ChartData data, _) => data.y,
                 dataLabelSettings: DataLabelSettings(isVisible: true , textStyle: TextStyle( fontSize: 18 , fontWeight: FontWeight.bold)),
-                //explode: true,
-                // explodeOffset: '5%',
-                // explodeIndex: 2,
+                // explode: true,
+                // explodeOffset: '15%',
+                // explodeIndex: 3,
               ),
             ),
           ),

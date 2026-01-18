@@ -2,8 +2,6 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:syncfusion_chart_demo/chart_demo/CartesianChart.dart';
 import 'package:syncfusion_chart_demo/chart_demo/PyramidChart.dart';
-import 'package:syncfusion_flutter_charts/charts.dart';
-
 import 'chart_demo/CircularChart.dart';
 import 'chart_demo/FunnelChart.dart';
 
